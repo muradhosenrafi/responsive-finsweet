@@ -1,0 +1,286 @@
+@media (min-width: 320px) and (max-width:575.99px){
+    .bannr h1 {
+    font-size: 35px;
+}
+.navbar-collapse {
+	text-align: center;
+}
+nav .nav-button {
+	margin-left: -6px;
+}
+nav .nav-button{
+	transition: .5s;
+	background: lch(87.91% 48.07 88.61);
+	color: black;
+}
+nav .navbar-nav {
+	background: rgba(31, 49, 100,0.90);
+
+}
+.bannr h1 {
+	font-size: 25px;
+	margin-top: -89px;
+	text-align: center;
+}
+.bannr p {
+	font-weight: 500;
+	padding-top: 18px;
+	padding-bottom: 50px;
+	line-height: 17px;
+	text-align: center;
+}
+.bannr .row {
+	text-align: center;
+}
+	.view-pricing {
+	font-weight: 500;
+	margin-left: 38px;
+}
+.view-work {
+	background: #FCD980;
+	color: #000;
+	border-radius: 36px;
+	padding: 10px 10px;
+	font-weight: 500;
+}
+.work-part .title h2 {
+	font-size: 20px;
+}
+.work-part {
+	padding: 26px 0px;
+	text-align: center;
+}
+.work-part .work p {
+	max-width: none;
+	padding: -0px 53px;
+	text-align: center;
+}
+.row .title p {
+	padding: 0px 18px;
+	text-align: center;
+	margin: 19px;
+	max-width: none;
+}
+.banner-image {
+	   padding-top: 40px;
+}
+.bannr {
+	padding-bottom: 18px;
+}
+.bannr p {
+    width: auto;
+}
+.view-pricing i {
+    right: 0px;
+    display: none;
+}
+.project .title h2 {
+	font-size:20px ;
+}
+.project .project-card .overlay {
+	display: none;
+}
+.project .p-card .overlay {
+	display: none;
+}
+.about h3 {
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 25px;
+}
+.faq .title h2 {
+	font-weight: 600;
+	font-size: 20px;
+    padding-bottom: 10px;
+}
+.title h2 {
+	font-size: 17px;
+}
+.features {
+	background: #F4F6FC;
+	padding: 29px 0px;
+}
+.features .title p{
+	max-width: none;
+}
+.project {
+	padding: 60px 0px;
+}
+.about {
+	background: rgba(244, 246, 252, 1);
+	padding: 60px 0px;
+}
+.about .title h2 {
+max-width: none;
+}
+.about h3 {
+	text-align: center;
+	max-width: none;
+}
+.contact p {
+	max-width: none;
+	padding-bottom: 30px;
+}
+.faq .title h2 {
+	max-width: none;
+	text-align: center;
+}
+.about .title h2 {
+	font-size: 45px;
+	line-height: 47px;
+}
+img, svg {
+	vertical-align: 2px;
+}
+.p-card{
+	margin-left: -6px;
+}
+element {
+	text-align: center;
+}
+.project img:nth-child(2) {
+	margin-top: 12px;
+}
+.title p {
+	padding: 29px 0px;
+    	text-align: center;
+}
+.work-part .work h4 {
+	font-size: 20px;
+	padding: 20px 8px;
+}
+.title a {
+	font-size: 15px;
+}
+.project-card{
+  padding-top: 25px;
+}
+p {
+	margin-top: -10px;
+	margin-bottom: -1rem;
+}
+.about .title h2 {
+text-align: center
+}
+.faq .title a {
+	font-size: 13px;
+}
+.faq .accordion-button {
+	font-weight: 600;
+	font-size: 12px;
+}
+.faq .accordion-button span {
+	font-weight: 500;
+	font-size: 14px;
+	padding-right: 10px;
+}
+.faq {
+	padding-top: 66px;
+	padding-bottom: 128px;
+}
+.faq .accordion-body {
+	line-height: 21px;
+	padding: 0px 44px;
+}
+.imgs .overlay {
+display: none;
+}
+.contact h4 {
+margin-top: 15px;
+  margin-bottom: 1.5rem;
+}
+.contact {
+padding: 10px;
+text-align: center;
+}
+.contact input {
+	padding: 12px 85px;
+	border-radius: 29px;
+	margin-bottom: 13px;
+	font-size: 18px;
+}
+.contact button {
+	padding: 16px 155px;
+	margin-top: 25px;
+}
+.about .imges {
+	padding-top: 20px;
+	align-items: center;
+padding-left: 50px;
+}
+.footer-billow .navbar-nav{
+	display: none;
+}
+.footer-billow p {
+	font-weight: 400;
+	font-size: 12px;
+	padding-top: 23px;
+	padding-bottom: 12px;
+}
+footer .contact-part {
+	bottom: -600px;
+	left: -74px;
+	margin-left: -8px;
+	padding-right: 64px;
+}
+footer {
+	background: #1C1E53;
+	padding: 24px;
+}
+footer .title h2 {
+	font-size: 25px;
+	margin-top: 37px;
+	text-align: center;
+}
+footer .contact-part {
+	bottom: -283px;
+	left: -212px;
+	margin-left: -8px;
+	padding-right: 64px;
+	padding-bottom: -298px;
+	padding-left: 220px;
+
+}
+.blog {
+    padding: 60px 0;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+    .card-title {
+        font-size: 16px;
+    }
+	.card-title h5{
+		margin-top: 23px;
+	}
+.blog .title h2 {
+	font-weight: 600;
+	font-size: 25px;
+	text-align: center;
+}
+.blog {
+	padding: 34px 0;
+}
+.blog .card {
+	margin-top: 18px;
+}
+.card-body p {
+	margin-bottom: 1rem;
+}
+footer .contact-part p {
+	font-weight: 500;
+	width: 184px;
+	font-size: 12px;
+}
+footer .title p {
+	padding: 0;
+	max-width: none;
+}
+.faq .accordion-body {
+	line-height: 16px;
+	font-size: 12px;
+}
+}
